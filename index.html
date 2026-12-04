@@ -288,6 +288,52 @@
     </tbody></table>
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+    <tr onmouseout="dexscale_stop()" onmouseover="dexscale_start()">
+      <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one">
+          <img src='images/dexscale.png' width="160" style="position: absolute; top: 50%; transform: translateY(-50%);">
+          <div class="two" id='dexscale_image'><video  width=100% height=100% muted autoplay loop>
+          <source src="images/dexscale.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+          </video></div>
+        </div>
+        <script type="text/javascript">
+          function dexscale_start() {
+            document.getElementById('dexscale_image').style.opacity = "1";
+          }
+
+          function dexscale_stop() {
+            document.getElementById('dexscale_image').style.opacity = "0";
+          }
+          dexscale_stop()
+        </script>
+      </td>
+      <td style="padding:20px;width:75%;vertical-align:middle">
+        <a href="https://dex-scale-framework.github.io/">
+          <papertitle>DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale</papertitle>
+        </a>
+        <br>
+        <a href="https://scholar.google.com/citations?user=CczTpzgAAAAJ&hl=en">Sam Mady</a>,
+        <a href="https://mohakbhardwaj.github.io/">Mohak Bhardwaj</a>,
+        <a href="https://scholar.google.com/citations?user=0dQzZH8AAAAJ&hl=en">Asif Rana</a>,
+        <a href="https://nblauch.github.io/">Nicholas Blauch</a>,
+        <a href="https://jessicayin.github.io/">Jessica Yin</a>,
+        <a href="https://jayjunlee.github.io/">Jayjun Lee</a>,
+        <strong>Patrick Yin</strong>,
+        <a href="https://scholar.google.com/citations?user=TCYAoF8AAAAJ&hl=en">Karl Van Wyk</a>,
+        <a href="https://scholar.google.com/citations?user=sCTJI-0AAAAJ">Ankur Handa</a>,
+        <a href="https://scholar.google.com/citations?user=4bl7qAgAAAAJ">Nathan Ratliff</a>
+        <br>
+        <em>arXiv 2026</em>
+        <br>
+        <a href="https://dex-scale-framework.github.io/">project page</a>
+  /
+        <a href="https://arxiv.org/abs/2612.04162">arXiv</a>
+        <p></p>
+        <p>Disaggregated training for large-scale sim RL</p>
+      </td>
+    </tr>
+
     <tr onmouseout="fovidex_stop()" onmouseover="fovidex_start()">
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
@@ -317,10 +363,10 @@
         <a href="https://www.linkedin.com/in/nicolas-mo%C3%ABnne-loccoz-71040512/">Nicolas Moenne-Loccoz</a>,
         <a href="https://jayjunlee.github.io/">Jayjun Lee</a>,
         <strong>Patrick Yin</strong>,
-        <a href="https://research.nvidia.com/labs/srl/authors/muhammad-asif-rana/">Asif Rana</a>,
+        <a href="https://scholar.google.com/citations?user=0dQzZH8AAAAJ&hl=en">Asif Rana</a>,
         <a href="https://mohakbhardwaj.github.io/">Mohak Bhardwaj</a>,
         <a href="https://jessicayin.github.io/">Jessica Yin</a>,
-        <a href="https://www.linkedin.com/in/ossamaahmed/">Sam Mady</a>,
+        <a href="https://scholar.google.com/citations?user=CczTpzgAAAAJ&hl=en">Sam Mady</a>,
         <a href="https://www.linkedin.com/in/marilyn-reeb-76889034/">Marilyn Reeb</a>,
         <a href="https://scholar.google.com/citations?user=TCYAoF8AAAAJ&hl=en">Karl Van Wyk</a>,
         <a href="https://scholar.google.com/citations?user=4bl7qAgAAAAJ">Nathan Ratliff</a>,
@@ -621,8 +667,7 @@
           <papertitle>Open X-Embodiment: Robotic Learning Datasets and RT-X Models </papertitle>
         </a>
         <br>
-        <a href="https://robotics-transformer-x.github.io/">Open X-Embodiment Collaboration,</a> ...,
-        <strong>Patrick Yin</strong>, ...
+        <a href="https://robotics-transformer-x.github.io/">Open X-Embodiment Collaboration</a>
         <br>
         <em>ICRA 2024 <span style="color:red"><b>(Best Paper)</b></span></em>  
         <br>
